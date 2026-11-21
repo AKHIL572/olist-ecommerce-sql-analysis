@@ -1,4 +1,4 @@
-# 🛒 E-Commerce Sales & Delivery Data Analysis: SQL Pipeline & Power BI
+# 🛒 E-commerce Sales & Delivery Analytics with SQL and Power BI
 
 📖 [Data Dictionary](docs/DATA_DICTIONARY.md) — 
 Detailed description of all tables, 
